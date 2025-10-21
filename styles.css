@@ -1,0 +1,214 @@
+/* --- RESET BÁSICO Y ESTILO GENERAL --- */
+body {
+    font-family: 'Georgia', serif; 
+    background-color: #f4f7f2; /* Color tierra o verde muy pálido */
+    color: #384236; /* Texto en verde oscuro/gris para contraste suave */
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+h1, h2 {
+    font-family: 'Arial', sans-serif; 
+    font-weight: bold;
+}
+
+/* --- ESTILOS PRINCIPALES DE LA FICHA --- */
+.ficha-planta {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 15px; /* Bordes suaves */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); 
+}
+
+/* --- ENCABEZADO Y TÍTULOS --- */
+.ficha-encabezado {
+    text-align: center;
+    border-bottom: 2px solid #e0e5df;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.nombre-cientifico {
+    font-style: italic;
+    color: #8b9d88;
+}
+
+/* --- IMAGEN --- */
+.imagen-contenedor {
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.imagen-contenedor img {
+    width: 100%; 
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+/* --- SECCIONES DE CONTENIDO --- */
+.seccion-cuidados, .seccion-extra {
+    margin-bottom: 30px;
+    padding: 15px;
+    border-left: 5px solid #8BC34A; /* Color de acento base */
+    background-color: #f9fff6; 
+    border-radius: 5px;
+}
+
+/* --- LISTA DE CUIDADOS --- */
+.lista-cuidados {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-cuidados li {
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px dashed #e0e5df;
+}
+
+.lista-cuidados li:last-child {
+    border-bottom: none;
+}
+
+.lista-cuidados i {
+    font-size: 1.5em;
+    margin-right: 15px;
+}
+
+.cuidado-titulo {
+    font-weight: bold;
+    min-width: 80px; 
+    color: #4CAF50; /* Color de título base */
+}
+
+/* --- PIE DE PÁGINA --- */
+.ficha-pie {
+    text-align: center;
+    font-size: 0.8em;
+    color: #a7a7a7;
+    margin-top: 30px;
+}
+
+.ficha-pie a {
+    color: #4CAF50;
+    text-decoration: none;
+}
+.ficha-pie a:hover {
+    text-decoration: underline;
+}
+
+/* ==================================== */
+/* 📱 RESPONSIVIDAD (Ajustes para Móviles) */
+/* ==================================== */
+
+@media (max-width: 600px) {
+    .ficha-planta, .menu-contenedor {
+        margin: 0;
+        padding: 15px;
+        border-radius: 0;
+    }
+
+    .ficha-encabezado h1 {
+        font-size: 1.8em;
+    }
+
+    .lista-cuidados li {
+        flex-wrap: wrap; /* Permite que el contenido se ajuste a la siguiente línea */
+        align-items: flex-start;
+    }
+
+    .cuidado-titulo {
+        min-width: auto;
+        margin-right: 10px;
+    }
+}
+
+
+/* ==================================== */
+/* 🎛️ ESTILOS PARA EL MENÚ PRINCIPAL */
+/* ==================================== */
+
+.menu-contenedor {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.lista-menu {
+    display: flex;
+    flex-direction: column; 
+    gap: 15px; 
+    padding: 20px 0;
+}
+
+.boton-planta {
+    display: block; 
+    padding: 15px 20px;
+    background-color: #4CAF50; 
+    color: white;
+    text-decoration: none; 
+    border-radius: 8px;
+    font-size: 1.2em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.boton-planta:hover {
+    background-color: #388E3C;
+}
+
+
+/* ==================================== */
+/* 🌿 ESTILOS DE PERSONALIDAD POR PLANTA (Aplicados vía clases en el HTML) */
+/* ==================================== */
+
+/* --- GUAYABA (Tono rojizo/rosado) --- */
+.guayaba-color h1, .guayaba-color h2, .guayaba-color .cuidado-titulo {
+    color: #E91E63; 
+}
+.guayaba-color .seccion-cuidados, .guayaba-color .seccion-extra {
+    border-left: 5px solid #F06292;
+}
+
+/* --- LIMONARIA (Tono amarillo brillante/cítrico) --- */
+.limonaria-color h1, .limonaria-color h2, .limonaria-color .cuidado-titulo {
+    color: #FFC107; 
+}
+.limonaria-color .seccion-cuidados, .limonaria-color .seccion-extra {
+    border-left: 5px solid #FFEB3B;
+}
+
+/* --- CEBOLLÍN (Tono morado suave/lila) --- */
+.cebollin-color h1, .cebollin-color h2, .cebollin-color .cuidado-titulo {
+    color: #9C27B0;
+}
+.cebollin-color .seccion-cuidados, .cebollin-color .seccion-extra {
+    border-left: 5px solid #CE93D8;
+}
+
+/* --- CHAYA (Tono verde intenso/selvático) --- */
+.chaya-color h1, .chaya-color h2, .chaya-color .cuidado-titulo {
+    color: #009688;
+}
+.chaya-color .seccion-cuidados, .chaya-color .seccion-extra {
+    border-left: 5px solid #4DB6AC;
+}
+
+/* --- EPAZOTE (Tono verde oscuro/terroso) --- */
+.epazote-color h1, .epazote-color h2, .epazote-color .cuidado-titulo {
+    color: #6D4C41;
+}
+.epazote-color .seccion-cuidados, .epazote-color .seccion-extra {
+    border-left: 5px solid #A1887F;
+}
